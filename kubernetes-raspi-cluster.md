@@ -5,6 +5,7 @@
 
 * https://tech.stylight.com/building-a-bare-metal-kubernetes-cluster-on-raspberry-pi/
 * https://blog.alexellis.io/self-hosting-kubernetes-on-your-raspberry-pi/
+* https://anthonynsimon.com/blog/one-man-saas-architecture/
 
 ## Links
 
