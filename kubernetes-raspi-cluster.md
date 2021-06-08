@@ -8,6 +8,6 @@
 * https://anthonynsimon.com/blog/one-man-saas-architecture/
 
 ## Links
-
+* [PoE + Hat](https://www.rasppishop.de/RPi-PoE-HAT?src=raspberrypi)
 * [case](https://www.etsy.com/de/listing/601443602/c4labs-8-slot-cluster-cloudlet-stackable?)
 * [k3s](https://k3s.io/)
