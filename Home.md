@@ -1,9 +1,13 @@
-Welcome to the projects wiki!
+# Welcome to the projects wiki!
 
 ## ideas
 
+### k8s raspi cluster
 * https://github.com/stereosupersonic/projects/wiki/kubernetes-raspi-cluster
 
+### mp3 jukebox for party and @home
+
+* TODO 
 
 ### spotify to mp3 
 add a spotify song id or url and get a mp3 back
