@@ -4,7 +4,7 @@
 
 * [Turing Pi 1 ](https://turingpi.com/)
 * [Raspberry Pi Cluster Ep 2 - Setting up the Cluster](https://www.youtube.com/watch?v=xNndbfxMCLo)
-
+* https://www.kickstarter.com/projects/pastudan/pibox-a-modular-raspberry-pi-storage-server/
 
 ## Articles
 
