@@ -1,5 +1,10 @@
 # kubernetes raspi cluster
 
+## Hardware
+
+* [Turing Pi 1 ](https://turingpi.com/)
+* [Raspberry Pi Cluster Ep 2 - Setting up the Cluster](https://www.youtube.com/watch?v=xNndbfxMCLo)
+
 
 ## Articles
 
