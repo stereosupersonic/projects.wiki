@@ -8,6 +8,8 @@
 
 ## Articles
 
+* https://www.jeffgeerling.com/blog/2020/raspberry-pi-cluster-episode-2-setting-cluster
+
 * https://tech.stylight.com/building-a-bare-metal-kubernetes-cluster-on-raspberry-pi/
 * https://blog.alexellis.io/self-hosting-kubernetes-on-your-raspberry-pi/
 * https://anthonynsimon.com/blog/one-man-saas-architecture/
