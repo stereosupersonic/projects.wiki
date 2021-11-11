@@ -2,6 +2,10 @@
 
 ## ideas
 
+### status monitor
+
+* https://github.com/louislam/uptime-kuma
+
 ### k8s raspi cluster
 * https://github.com/stereosupersonic/projects/wiki/kubernetes-raspi-cluster
 
