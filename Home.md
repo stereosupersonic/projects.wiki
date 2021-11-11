@@ -2,6 +2,10 @@
 
 ## ideas
 
+### setup raspi via ansible
+
+* [traefik](https://github.com/myth/ansible-traefik-docker)
+
 ### status monitor
 
 * https://github.com/louislam/uptime-kuma
