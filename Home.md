@@ -6,6 +6,10 @@
 
 * [traefik](https://github.com/myth/ansible-traefik-docker)
 
+### internet speed monitoring
+
+* https://www.jeffgeerling.com/blog/2021/monitor-your-internet-raspberry-pi
+
 ### status monitor
 
 * https://github.com/louislam/uptime-kuma
