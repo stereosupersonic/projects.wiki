@@ -6,10 +6,13 @@
 * [Raspberry Pi Cluster Ep 2 - Setting up the Cluster](https://www.youtube.com/watch?v=xNndbfxMCLo)
 * https://www.kickstarter.com/projects/pastudan/pibox-a-modular-raspberry-pi-storage-server/
 
+
 ## Articles
 
 * https://www.jeffgeerling.com/tags/cluster
 * https://www.jeffgeerling.com/blog/2020/raspberry-pi-cluster-episode-2-setting-cluster
+* http://www.pidramble.com/wiki/hardware/pis
+
 
 * https://tech.stylight.com/building-a-bare-metal-kubernetes-cluster-on-raspberry-pi/
 * https://blog.alexellis.io/self-hosting-kubernetes-on-your-raspberry-pi/
