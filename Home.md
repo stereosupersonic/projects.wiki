@@ -2,6 +2,16 @@
 
 ## ideas
 
+### setup a tor relay 
+
+* https://blog.torproject.org/run-a-bridge-campaign/
+
+* video https://www.youtube.com/watch?v=sk1afsot2n8
+
+* https://community.torproject.org/relay/setup/bridge/docker/
+
+
+
 ### setup raspi via ansible
 
 * [traefik](https://github.com/myth/ansible-traefik-docker)
@@ -9,6 +19,7 @@
 ### internet speed monitoring
 
 * https://www.jeffgeerling.com/blog/2021/monitor-your-internet-raspberry-pi
+
 
 ### status monitor
 
