@@ -2,6 +2,10 @@
 
 ## ideas
 
+### build docker images via github actions including raspi (Arm) images 
+
+* e.g. https://github.com/getumbrel/docker-tor/blob/master/.github/workflows/on-push.yml
+
 ### setup a tor relay 
 
 * https://blog.torproject.org/run-a-bridge-campaign/
