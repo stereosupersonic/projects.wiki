@@ -2,6 +2,11 @@
 
 ## ideas
 
+### setup bitcoin full note 
+
+* umbrel https://github.com/getumbrel/umbrel
+* raspiblitz https://github.com/rootzoll/raspiblitz 
+
 ### build docker images via github actions including raspi (Arm) images 
 
 * e.g. https://github.com/getumbrel/docker-tor/blob/master/.github/workflows/on-push.yml
@@ -19,12 +24,12 @@
 ### setup raspi via ansible
 
 * [traefik](https://github.com/myth/ansible-traefik-docker)
-
+* https://github.com/stereosupersonic/ansible-pi
 
 ### internet speed monitoring
 
 * https://www.jeffgeerling.com/blog/2021/monitor-your-internet-raspberry-pi
-* https://github.com/stereosupersonic/ansible-pi
+
 
 ### status monitor
 
