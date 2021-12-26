@@ -5,6 +5,8 @@
 ### setup bitcoin full note 
 
 * umbrel https://github.com/getumbrel/umbrel
+** docker compose https://github.com/getumbrel/umbrel/blob/master/docker-compose.yml
+
 * raspiblitz https://github.com/rootzoll/raspiblitz 
 
 ### build docker images via github actions including raspi (Arm) images 
