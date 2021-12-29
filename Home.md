@@ -40,6 +40,9 @@
 * https://schroederdennis.de/monitoring/uptime-kuma-die-statusseite-fur-die-eigene-webseite-monitoring/
 
 ### k8s raspi cluster
+
+https://github.com/stereosupersonic/k3s-ansible/projects/1
+
 * https://github.com/stereosupersonic/projects/wiki/kubernetes-raspi-cluster
 
 ### mp3 jukebox for party and @home
