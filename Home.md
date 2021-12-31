@@ -2,7 +2,7 @@
 
 ## ideas
 
-### setup bitcoin full note 
+### setup bitcoin full note ✅ 
 
 * umbrel https://github.com/getumbrel/umbrel
 * * docker compose https://github.com/getumbrel/umbrel/blob/master/docker-compose.yml
@@ -23,7 +23,7 @@
 
 
 
-### setup raspi via ansible
+### setup raspi via ansible ✅ 
 
 * [traefik](https://github.com/myth/ansible-traefik-docker)
 * https://github.com/stereosupersonic/ansible-pi
@@ -39,7 +39,7 @@
 * https://www.youtube.com/watch?v=7-GgSoewyJg
 * https://schroederdennis.de/monitoring/uptime-kuma-die-statusseite-fur-die-eigene-webseite-monitoring/
 
-### k8s raspi cluster
+### k8s raspi cluster ✅ 
 
 https://github.com/stereosupersonic/k3s-ansible/projects/1
 
