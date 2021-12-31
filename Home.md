@@ -45,6 +45,10 @@ https://github.com/stereosupersonic/k3s-ansible/projects/1
 
 * https://github.com/stereosupersonic/projects/wiki/kubernetes-raspi-cluster
 
+#### k3s depoy jenkins via ansible
+
+* https://www.youtube.com/watch?v=H7EzPDUBZQE
+
 ### mp3 jukebox for party and @home
 
 * TODO 
