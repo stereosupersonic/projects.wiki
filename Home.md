@@ -44,6 +44,9 @@
 https://github.com/stereosupersonic/k3s-ansible/projects/1
 
 * https://github.com/stereosupersonic/projects/wiki/kubernetes-raspi-cluster
+#### k3s storage 
+
+* nfs or something else
 
 #### k3s depoy jenkins via ansible
 
