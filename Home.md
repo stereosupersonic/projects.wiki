@@ -55,6 +55,7 @@ https://github.com/stereosupersonic/k3s-ansible/projects/1
 
 * https://www.amazon.de/Cloud-EX2-Ultra-Spielkonsolen-WDBVBZ0080JCH-EESN/dp/B01BIGSRLS/ref=psdc_430138031_t3_B085R946DJ?th=1
 
+* setup nfs server on raspi https://github.com/geerlingguy/kubernetes-101/tree/master/episode-05/nfs-server
 * https://getmob.de/2021/04/16/mount-wd-my-cloud-ex2-nas-in-raspberry/
 
 #### k3s depoy jenkins via ansible
