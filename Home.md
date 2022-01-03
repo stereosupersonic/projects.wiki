@@ -48,6 +48,11 @@ https://github.com/stereosupersonic/k3s-ansible/projects/1
 
 * nfs or something else https://rpi4cluster.com/k3s/k3s-storage-setting/
 
+##### nfs 
+
+* https://www.amazon.de/Cloud-EX2-Ultra-Spielkonsolen-WDBVBZ0080JCH-EESN/dp/B01BIGSRLS/ref=psdc_430138031_t3_B085R946DJ?th=1
+* https://getmob.de/2021/04/16/mount-wd-my-cloud-ex2-nas-in-raspberry/
+
 #### k3s depoy jenkins via ansible
 
 * https://www.youtube.com/watch?v=H7EzPDUBZQE
