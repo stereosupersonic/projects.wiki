@@ -5,6 +5,7 @@
 ### homepage redesign 
 
 * Portfolio
+* integrate TIL
 * blog?
 
 ### setup bitcoin full note ✅ 
