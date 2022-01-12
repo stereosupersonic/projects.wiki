@@ -2,6 +2,11 @@
 
 ## ideas
 
+### homepage redesign 
+
+* Portfolio
+* blog?
+
 ### setup bitcoin full note ✅ 
 
 * umbrel https://github.com/getumbrel/umbrel
