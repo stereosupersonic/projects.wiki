@@ -2,6 +2,11 @@
 
 ## ideas
 
+### raspi as wlan accesspoint 
+
+* TODO
+
+
 ### homepage redesign 
 
 * Portfolio
