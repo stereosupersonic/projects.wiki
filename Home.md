@@ -2,7 +2,7 @@
 
 ## ideas
 
-### [raspi as wlan accesspoint](../aspi-as-wlan-accesspoint)
+### [raspi as wlan accesspoint](../raspi-as-wlan-accesspoint)
 
 
 
