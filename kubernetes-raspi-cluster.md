@@ -7,7 +7,9 @@
 * https://www.kickstarter.com/projects/pastudan/pibox-a-modular-raspberry-pi-storage-server/
 
 
-## Articles
+## Articles 
+
+* https://tutorials-raspberrypi.de/supercomputer-raspberry-pi-kubernetes-cluster/
 
 * https://www.jeffgeerling.com/tags/cluster
 * https://www.jeffgeerling.com/blog/2020/raspberry-pi-cluster-episode-2-setting-cluster
