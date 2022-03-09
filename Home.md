@@ -49,13 +49,8 @@
 * https://www.youtube.com/watch?v=7-GgSoewyJg
 * https://schroederdennis.de/monitoring/uptime-kuma-die-statusseite-fur-die-eigene-webseite-monitoring/
 
-### k8s raspi cluster ✅ 
+### k8s raspi cluster(../wiki/kubernetes-raspi-cluster)
 
-https://tutorials-raspberrypi.de/supercomputer-raspberry-pi-kubernetes-cluster/
-
-https://github.com/stereosupersonic/k3s-ansible/projects/1
-
-* https://github.com/stereosupersonic/projects/wiki/kubernetes-raspi-cluster
 #### k3s storage 
 
 * nfs or something else https://rpi4cluster.com/k3s/k3s-storage-setting/
@@ -74,7 +69,8 @@ https://github.com/stereosupersonic/k3s-ansible/projects/1
 
 * https://www.youtube.com/watch?v=H7EzPDUBZQE
 
-### mp3 jukebox for party and @home
+
+## mp3 jukebox for party and @home
 
 * TODO 
 
