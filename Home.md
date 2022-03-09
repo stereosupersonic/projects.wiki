@@ -49,7 +49,7 @@
 * https://www.youtube.com/watch?v=7-GgSoewyJg
 * https://schroederdennis.de/monitoring/uptime-kuma-die-statusseite-fur-die-eigene-webseite-monitoring/
 
-### k8s raspi cluster(../wiki/kubernetes-raspi-cluster)
+### [k8s raspi cluster](../wiki/kubernetes-raspi-cluster)
 
 #### k3s storage 
 
