@@ -1,5 +1,8 @@
 # kubernetes raspi cluster
 
+repo: https://github.com/stereosupersonic/k3s-ansible/projects/1
+
+
 ## Hardware
 
 * [Turing Pi 1 ](https://turingpi.com/)
