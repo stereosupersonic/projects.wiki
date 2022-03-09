@@ -51,6 +51,8 @@
 
 ### k8s raspi cluster ✅ 
 
+https://tutorials-raspberrypi.de/supercomputer-raspberry-pi-kubernetes-cluster/
+
 https://github.com/stereosupersonic/k3s-ansible/projects/1
 
 * https://github.com/stereosupersonic/projects/wiki/kubernetes-raspi-cluster
