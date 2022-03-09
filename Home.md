@@ -1,9 +1,14 @@
 # Welcome to the projects wiki!
 
-## ideas
+## ideas 
 
-### [raspi as wlan accesspoint](../wiki/raspi-as-wlan-accesspoint)
+### Anki lernen
 
+* [ct+ Gute Karten](https://www.heise.de/select/ct/2019/16/1564406658572730)
+* https://www.natemeyvis.com/writing/on-using-anki/
+
+
+### [raspi as wlan accesspoint](../wiki/raspi-as-wlan-accesspoint) ✅ 
 
 
 ### homepage redesign 
