@@ -77,7 +77,7 @@
 
 ## mp3 jukebox for party and @home
 
-* TODO 
+https://github.com/stereosupersonic/projects/wiki/music-universe
 
 ### spotify to mp3 
 add a spotify song id or url and get a mp3 back
