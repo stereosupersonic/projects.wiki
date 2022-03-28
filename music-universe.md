@@ -23,3 +23,9 @@ its about self-hosted music without spotify or itunes.
 * can create playlists
 * search and queue songs that's been played next
 
+
+
+### projects to watch 
+
+* https://github.com/jbh-cloud/spotify_sync
+* https://github.com/JVT038/MetaTube
