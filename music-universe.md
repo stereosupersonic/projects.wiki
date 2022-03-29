@@ -29,3 +29,4 @@ its about self-hosted music without spotify or itunes.
 
 * https://github.com/jbh-cloud/spotify_sync
 * https://github.com/JVT038/MetaTube
+* https://github.com/regisb/spotify-onthego
