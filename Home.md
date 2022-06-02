@@ -11,7 +11,7 @@
 ### [raspi as wlan accesspoint](../wiki/raspi-as-wlan-accesspoint) ✅ 
 
 
-### homepage redesign 
+### [homepage redesign](https://github.com/users/stereosupersonic/projects/2)
 
 * Portfolio
 * integrate TIL
