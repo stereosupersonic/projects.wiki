@@ -2,6 +2,11 @@
 
 ## ideas 
 
+### Resol auslesen
+
+* Resol VBus Lan https://www.resol.de/de/produktdetail/76
+* Resol Deltasol M https://www.resol.de/Produktdokumente/48000831_DeltaSol_M.monde.pdf
+
 ### Anki lernen
 
 * [ct+ Gute Karten](https://www.heise.de/select/ct/2019/16/1564406658572730)
