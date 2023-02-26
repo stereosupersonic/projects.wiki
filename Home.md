@@ -7,7 +7,8 @@
 * Resol VBus Lan https://www.resol.de/de/produktdetail/76
 * Resol Deltasol M https://www.resol.de/Produktdokumente/48000831_DeltaSol_M.monde.pdf
 * https://forum.fhem.de/index.php/topic,128174.msg1226030.html#msg1226030
-
+* VBus Viewer Win7 https://www.resol.de/de/software 
+* * try win7 via vbox
 
 ### Anki lernen
 
