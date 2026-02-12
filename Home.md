@@ -2,13 +2,18 @@
 
 ## ideas 
 
-### Resol thermisches Solar auslesen
+### self-hosting
 
-* Resol VBus Lan https://www.resol.de/de/produktdetail/76
-* Resol Deltasol M https://www.resol.de/Produktdokumente/48000831_DeltaSol_M.monde.pdf
-* https://forum.fhem.de/index.php/topic,128174.msg1226030.html#msg1226030
-* VBus Viewer Win7 https://www.resol.de/de/software 
-* * try win7 via vbox
+inspired by https://fulghum.io/self-hosting 
+
+##### Hardware 
+
+* suggested: Beelink SER5 / SER9  https://www.amazon.de/Beelink-LPDDR5X-PCIe4-0-Gaming-Display/dp/B09HGMV1ZN?th=1 
+
+#### Software 
+
+* Proxmox - Proxmox ist eine Plattform, mit der du aus einem Server viele virtuelle Server machst.
+
 
 ### Anki lernen
 
@@ -45,7 +50,6 @@
 * https://community.torproject.org/relay/setup/bridge/docker/
 
 
-
 ### setup raspi via ansible ✅ 
 
 * [traefik](https://github.com/myth/ansible-traefik-docker)
@@ -62,7 +66,6 @@
 * https://www.youtube.com/watch?v=7-GgSoewyJg
 * https://schroederdennis.de/monitoring/uptime-kuma-die-statusseite-fur-die-eigene-webseite-monitoring/
 
-### [k8s raspi cluster](../wiki/kubernetes-raspi-cluster)
 
 #### k3s storage 
 
@@ -88,6 +91,7 @@
 https://github.com/stereosupersonic/projects/wiki/music-universe
 
 ### spotify to mp3 
+
 add a spotify song id or url and get a mp3 back
 
 * https://github.com/mopidy/libspotify-archive
