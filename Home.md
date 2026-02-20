@@ -2,6 +2,11 @@
 
 ## ideas 
 
+### app monitoring 
+
+* upright https://dev.37signals.com/introducing-upright/
+* https://github.com/basecamp/upright
+
 ### self-hosting
 
 inspired by https://fulghum.io/self-hosting 
